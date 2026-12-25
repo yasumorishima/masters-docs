@@ -22,4 +22,4 @@ OB会サイトの編集画面（[/edit/masters](https://minami-baseball-ob.verce
 
 - [minami-baseball-ob](https://github.com/yasumorishima/minami-baseball-ob)（private） — OB会サイト本体
 - [minami-baseball-ob-docs](https://github.com/yasumorishima/minami-baseball-ob-docs) — 技術解説
-- [issue-images](https://github.com/yasumorishima/issue-images) — フィードバック画像ストレージ
+- issue-images（private） — フィードバック画像ストレージ
